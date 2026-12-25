@@ -1,0 +1,4 @@
+# How many times longer you can sprint (1 to 1000). 1 = normal game. Restart the game after changing.
+StaminaMultiplier=3
+# false = never download newer versions of this mod
+AutoUpdate=true
